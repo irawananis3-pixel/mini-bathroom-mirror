@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Good morning, love. Coffee is on, the good towel is yours today, "
-    "and if today goes sideways, blame this mirror — it saw you first."
+    "Morning, love. Coffee's on, the good towel is yours today, and if "
+    "the day goes sideways, blame this mirror — it saw you first."
 )
 
 
